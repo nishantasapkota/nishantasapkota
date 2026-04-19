@@ -1,0 +1,497 @@
+{
+  "profile": {
+    "name": "Nishanta Sapkota",
+    "title": "Full Stack Developer",
+    "availability": "Available for Work",
+    "bio": "Creative and detail-oriented Full Stack Developer with 4+ years of experience crafting scalable web applications. Skilled in leading cross-functional teams and driving end-to-end design processes—from research and ideation to high-fidelity implementation and deployment.",
+    "description": "With over 4 years of experience in full-stack development, I have the privilege of working with startups and enterprises alike, transforming complex problems into elegant, user-centered solutions. Skilled in leading cross-functional teams and driving end-to-end design processes.",
+    "dateOfBirth": "March 19, 2001",
+    "age": 24,
+    "maritalStatus": "Single",
+    "address": "Dhumbarahi",
+    "phone": "9816904336",
+    "email": "nishantasapkota@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nishanta-sapkota-b47447228/",
+    "github": "https://github.com/nishantasapkota"
+  },
+  "careerObjective": "Seeking to advance into a leadership role where I can guide and mentor a development team, address and resolve technical debt, and design scalable, high-quality web applications. I aim to create systems that adhere to modern standards, improve maintainability, and deliver real impact for users and businesses, while continuously learning and applying best practices in full-stack development.",
+  "stats": {
+    "yearsOfExperience": 4,
+    "projectsCompleted": 50,
+    "clientSatisfaction": 98
+  },
+  "education": [
+    {
+      "degree": "Bachelor's Degree",
+      "institution": "Divya Gyan College",
+      "university": "Tribhuvan University",
+      "major": "Computer Application",
+      "gpa": 3.18,
+      "year": "2019 – 2024",
+      "finalProject": "AI Integrated Food Application"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": ["React", "Vue", "JavaScript", "TypeScript", "Tailwind CSS", "HTML5", "CSS3"]
+    },
+    {
+      "category": "Backend",
+      "items": ["Laravel", "PHP", "Spring Boot", "Java", "Node.js", "Express"]
+    },
+    {
+      "category": "Database",
+      "items": ["MySQL", "PostgreSQL", "MongoDB"]
+    },
+    {
+      "category": "Tools & DevOps",
+      "items": ["Git", "Jenkins", "Docker", "AWS"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Karuna IT",
+      "position": "Full Stack Developer",
+      "duration": "August 2025 – Present",
+      "responsibilities": [
+        "Develop applications using Laravel and Vue",
+        "Design system architecture",
+        "Build APIs and integrations",
+        "Lead projects end-to-end",
+        "Mentor junior developers",
+        "Review code and ensure consistency",
+        "Maintain and improve systems"
+      ]
+    },
+    {
+      "company": "Samyukta Technology",
+      "position": "Full Stack Developer",
+      "duration": "January 2025 – August 2025",
+      "responsibilities": [
+        "Build responsive UIs using React",
+        "Convert UI/UX designs into components",
+        "Develop frontend and backend using React & Spring Boot",
+        "Build CMS using Laravel",
+        "Work on Inventory Management System",
+        "Integrate APIs and databases",
+        "Fix bugs and collaborate with team"
+      ]
+    },
+    {
+      "company": "Info Developers",
+      "position": "Web Developer",
+      "duration": "December 2022 – December 2024",
+      "responsibilities": [
+        "Refactor old projects and resolve technical debt",
+        "Develop backend using PHP Laravel",
+        "Connect frontend with backend and database",
+        "Fix bugs and implement requirements",
+        "Test features and review code",
+        "Integrate with Java microservices"
+      ]
+    },
+    {
+      "company": "Paradise IT",
+      "position": "Junior Developer",
+      "duration": "November 2021 – October 2022",
+      "responsibilities": [
+        "Assist in developing and maintaining frontend and backend parts of web applications",
+        "Support integration between UI and server-side logic",
+        "Work with databases to manage data",
+        "Test, debug, and fix issues",
+        "Collaborate with team members on features"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ecommerce & Tailor Management System",
+      "organization": "Karuna IT",
+      "duration": "3 Months (2026 - ongoing)",
+      "teamSize": 3,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "React", "MySQL"],
+      "overview": "Inventory & Order Management System with product catalog, tailor measurements, custom order tracking, inventory management, billing & invoicing",
+      "link": "",
+      "image": "ecommerce-tailor",
+      "features": [
+        "Account & Security with 2FA",
+        "Online Shop (Public Storefront)",
+        "Admin Dashboard & Analytics",
+        "Order Management System",
+        "Customer Management",
+        "Worker (Kaligadh) Management",
+        "Worker Salary & Advances",
+        "Dealer Purchase Tracking",
+        "Miscellaneous Expenses",
+        "Financial Overview & Reports",
+        "Activity Ledger with CSV Export",
+        "Billing & Invoice System",
+        "Inventory & Stock Management",
+        "Comprehensive Reports",
+        "Notifications & Alerts",
+        "Settings & Configuration"
+      ],
+      "detailedFeatures": {
+        "accountSecurity": [
+          "Sign up / Log in with email and password",
+          "Forgot password via email",
+          "Email verification required",
+          "Two-factor authentication (2FA) with authenticator app",
+          "Change password functionality",
+          "Delete account option"
+        ],
+        "onlineShop": [
+          "Product catalog with photos, descriptions, prices, and color options",
+          "Discount pricing (original and sale prices)",
+          "Sorting products by price or name",
+          "Shopping cart with fabric/color selection",
+          "Body measurements input (chest, waist, shoulder, length)",
+          "Checkout with delivery date and advance payment",
+          "Order confirmation page"
+        ],
+        "dashboard": [
+          "At-a-glance stats (orders, revenue, customers, worker payments)",
+          "Time period filter (week, month, year)",
+          "Recent orders display",
+          "Top customers tracking",
+          "Top products analytics",
+          "Quick links to all modules"
+        ],
+        "orderManagement": [
+          "Searchable order list with filters",
+          "Status tracking (In Progress, Completed)",
+          "Create new orders with full customization",
+          "Repeat order from templates",
+          "View complete order details",
+          "Assign workers to order items",
+          "Mark orders as complete",
+          "Delete orders"
+        ],
+        "customerManagement": [
+          "Searchable customer database",
+          "Add/edit customer profiles",
+          "View customer order history",
+          "Customer payment records",
+          "Delete customers"
+        ],
+        "workerPayments": [
+          "Payment history tracking",
+          "Filter by worker",
+          "Record new payments",
+          "Delete payment records"
+        ],
+        "workerSalary": [
+          "Salary overview dashboard",
+          "Worker salary cards with cycle dates",
+          "Advance payment tracking",
+          "Monthly salary configuration",
+          "Remaining salary calculations"
+        ],
+        "dealerPurchases": [
+          "Purchase tracking (Pending, Partially Paid, Fully Paid)",
+          "Overdue payment alerts",
+          "Record new purchases",
+          "Update payments",
+          "Delete purchase records"
+        ],
+        "expenses": [
+          "Expense tracking by category",
+          "Add new expenses (rent, electricity, supplies)",
+          "Update payments on expenses",
+          "Delete expense records"
+        ],
+        "financialOverview": [
+          "Summary: income, expenses, profit/loss",
+          "Pending receivables tracking",
+          "Income breakdown visualization",
+          "Expense breakdown by category"
+        ],
+        "ledger": [
+          "Full financial journal",
+          "Filter by credit/debit and date range",
+          "Opening/closing balance tracking",
+          "Export to CSV functionality"
+        ],
+        "billing": [
+          "Automatic invoice generation",
+          "Invoice list with status filters",
+          "Detailed invoice view",
+          "Payment recording",
+          "Payment receipt generation",
+          "Status tracking (Draft, Sent, Partially Paid, Paid, Overdue)",
+          "Print and PDF download",
+          "Bulk actions for invoices"
+        ],
+        "inventory": [
+          "Fabric stock tracking by type and color",
+          "Stock level indicators (In Stock, Low Stock, Out of Stock)",
+          "Add stock from dealer purchases",
+          "Auto-deduct stock on orders",
+          "Low stock alerts",
+          "Stock history log",
+          "Manual stock adjustments",
+          "Supplier linking",
+          "Material usage reports"
+        ],
+        "reports": [
+          "Sales report with trends",
+          "Product performance analytics",
+          "Customer report (top customers, new vs returning)",
+          "Worker productivity report",
+          "Expense report by category",
+          "Profit & loss report",
+          "Outstanding payments report",
+          "Inventory valuation report",
+          "Export all reports to CSV/PDF"
+        ],
+        "notifications": [
+          "System-generated alerts",
+          "Overdue order notifications",
+          "Pending payment alerts",
+          "Low stock warnings",
+          "Completed order notifications",
+          "Priority levels (High, Medium, Low)"
+        ],
+        "settings": [
+          "Profile management",
+          "Security settings (password, 2FA)",
+          "Appearance (Light/Dark mode)",
+          "Item categories management",
+          "Dealer categories",
+          "Expense categories",
+          "Workers management",
+          "Making costs configuration",
+          "Users & roles (Admin, Manager, Worker)",
+          "Product catalog management"
+        ]
+      },
+      "backend": "Laravel (PHP)",
+      "frontend": "React",
+      "release": "Git / Manual Deploy",
+      "versionControl": "Git",
+      "pmTools": "Jira",
+      "projectNature": "Client Project",
+      "status": "ongoing"
+    },
+    {
+      "name": "Restaurant Management (Food Ordering & Billing System)",
+      "organization": "Karuna IT",
+      "duration": "1 Month (2026 - present)",
+      "teamSize": 2,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Vue.js", "MySQL"],
+      "overview": "Food Ordering & Billing System with table management, food ordering (dine-in/takeaway), kitchen display, billing & invoicing, daily sales reports",
+      "link": "",
+      "image": "restaurant-management",
+      "features": [
+        "Table management",
+        "Food ordering (dine-in/takeaway)",
+        "Kitchen display",
+        "Billing & invoicing",
+        "Daily sales reports"
+      ],
+      "detailedFeatures": {
+        "accountSecurity": [
+          "Sign up / Log in with email and password",
+          "Forgot password via email",
+          "Email verification required",
+          "Two-factor authentication (2FA) with authenticator app",
+          "Change password functionality",
+          "Delete account option",
+          "Profile settings - Edit name, email, phone",
+          "Security settings - Manage 2FA and recovery codes"
+        ],
+        "onlineShop": [
+          "Menu browsing - Food items with photos, descriptions, prices",
+          "Discount pricing - Original and sale prices",
+          "Category filtering - Filter by cuisine type",
+          "Product search - Search for specific dishes",
+          "Product details - View ingredients and details",
+          "Add to cart - Add items to shopping cart",
+          "Shopping cart - Review items, subtotal, apply coupons",
+          "Quantity control - Adjust item quantities",
+          "Remove items - Remove items from cart",
+          "Checkout - Enter delivery details and complete order",
+          "Payment - Pay with credit card (Stripe integration)",
+          "Order confirmation - See confirmation after placing order",
+          "Success page - View order completed status",
+          "Demo cart - Test ordering flow with sample items"
+        ],
+        "publicPages": [
+          "Home page - Main landing with hero, popular items, blogs",
+          "About us - Restaurant story and description",
+          "Blog/News - Restaurant news, updates, articles",
+          "Gallery - Restaurant photos and ambiance",
+          "Contact - Contact form and information",
+          "Coupons - Available discount codes",
+          "Reservations - Book a table for dining in",
+          "Calorie info - Nutritional information page",
+          "Demo page - Demo ordering flow showcase"
+        ],
+        "dashboard": [
+          "Overview stats - View key metrics and summary",
+          "Recent orders - See latest orders and status",
+          "Quick navigation - One-click access to all sections"
+        ],
+        "orderManagement": [
+          "Order list - View all customer orders with search",
+          "Order details - See full order information",
+          "Order status - Track and update order progress",
+          "Receipt view - Generate order receipts",
+          "Delete orders - Remove orders when needed"
+        ],
+        "productManagement": [
+          "Product list - View all menu items",
+          "Add product - Create new food items with name, description, price",
+          "Edit product - Update item details, price, image, category",
+          "Delete product - Remove menu items",
+          "Online ordering toggle - Set which items are available online",
+          "Product images - Upload food photos"
+        ],
+        "categoryManagement": [
+          "Category list - View all food categories",
+          "Add category - Create new category",
+          "Edit category - Update category name",
+          "Delete category - Remove categories"
+        ],
+        "postManagement": [
+          "Post list - View all blog articles",
+          "Add post - Create new articles",
+          "Edit post - Update post content and images",
+          "Delete post - Remove posts"
+        ],
+        "couponManagement": [
+          "Coupon list - View all discount codes",
+          "Add coupon - Create new coupon with code, discount amount",
+          "Edit coupon - Update coupon details",
+          "Delete coupon - Remove coupons",
+          "Coupon display - Show available coupons on public site"
+        ],
+        "popupManagement": [
+          "Popup list - View promotional popups",
+          "Add popup - Create new popup with content",
+          "Edit popup - Update popup details",
+          "Delete popup - Remove popups"
+        ],
+        "reservationManagement": [
+          "Reservation list - View all table bookings",
+          "Add reservation - Create new booking",
+          "Edit reservation - Update booking details",
+          "Delete reservation - Remove bookings",
+          "Reservation status - Track booking status"
+        ],
+        "inquiryManagement": [
+          "Inquiry list - View all customer messages",
+          "View inquiry - Read full message details",
+          "Reply to inquiry - Respond to customers",
+          "Delete inquiry - Remove messages",
+          "Mark as read - Track which messages are handled"
+        ],
+        "billing": [
+          "Stripe checkout - Process card payments online",
+          "Payment confirmation - View payment status",
+          "Order receipts - Generate receipts for orders",
+          "Payment success - View successful payment page",
+          "Payment cancellation - Handle failed/cancelled payments"
+        ],
+        "settings": [
+          "Appearance - Light/Dark mode toggle",
+          "Profile settings - Edit admin profile",
+          "User management - Add/remove admin users",
+          "Security settings - Password and 2FA management"
+        ]
+      },
+      "backend": "Laravel (PHP)",
+      "frontend": "Vue.js",
+      "release": "Vercel",
+      "versionControl": "Git",
+      "pmTools": "Jira",
+      "projectNature": "Real client work at Karuna IT",
+      "status": "ongoing"
+    },
+    {
+      "name": "GeoTrack",
+      "organization": "Info Developers",
+      "duration": "1 year",
+      "teamSize": 8,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Vue", "Jenkins"],
+      "overview": "GPS tracking and fleet management platform with real-time tracking, route history, geofence alerts, fuel monitoring, and centralized dashboard",
+      "link": "https://www.geotrack.com.np/login",
+      "image": "geotrack"
+    },
+    {
+      "name": "E-commerce Platform",
+      "organization": "Karuna IT",
+      "duration": "4 months",
+      "teamSize": 4,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Vue", "Blade", "MySQL"],
+      "overview": "Web-based commerce system with product catalog management, shopping cart, secure payments, order tracking, customer accounts, and sales reporting.",
+      "link": "",
+      "image": "ecommerce-platform"
+    },
+    {
+      "name": "Inventory Management & Billing System",
+      "organization": "Samyukta Technology",
+      "duration": "7 months",
+      "teamSize": 5,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Next.js", "PostgreSQL"],
+      "overview": "Accounting and inventory platform for invoicing, expense tracking, stock management, and real-time financial reporting from one dashboard.",
+      "link": "https://khatamandu.com/",
+      "image": "inventory-billing"
+    },
+    {
+      "name": "Government Integrated CMS",
+      "organization": "Info Developers",
+      "duration": "6 months",
+      "teamSize": 4,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Nuxt.js", "MySQL"],
+      "overview": "Centralized website builder for government departments, designed to standardize structure, design consistency, and core functionality across official portals.",
+      "link": "https://doit.gov.np/",
+      "image": "government-cms"
+    },
+    {
+      "name": "Telecom Training Portal",
+      "organization": "Info Developers",
+      "duration": "6 months",
+      "teamSize": 5,
+      "role": "Full Stack Developer",
+      "techStack": ["Laravel", "Vue", "PostgreSQL"],
+      "overview": "Training and research management portal for Nepal Telecom, covering schedules, course information, records, announcements, and employee development workflows.",
+      "link": "https://ttrc.ntc.net.np/",
+      "image": "telecom-training"
+    }
+  ],
+  "competencies": [
+    {
+      "title": "Full Stack Development",
+      "description": "Building end-to-end web applications with scalable frontend architecture, backend systems, APIs, databases, and deployment workflows",
+      "icon": "users"
+    },
+    {
+      "title": "Frontend Engineering",
+      "description": "Creating responsive, accessible interfaces with reusable components, strong UX attention, and clean implementation across devices",
+      "icon": "layout"
+    },
+    {
+      "title": "Design-Driven Execution",
+      "description": "Bringing design thinking into development through polished UI detail, component consistency, rapid prototyping, and product-minded problem solving",
+      "icon": "layers"
+    }
+  ],
+  "services": [
+    {
+      "title": "Rapid Prototyping for MVPs",
+      "description": "Turn ideas into interactive prototypes. Validate concepts quickly with clickable prototypes and iterate based on feedback"
+    },
+    {
+      "title": "Scalable Design Systems",
+      "description": "Building scalable design systems that ensure consistency across products and teams"
+    }
+  ]
+}

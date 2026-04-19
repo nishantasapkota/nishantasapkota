@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F9FAFB"/>
+  
+  <!-- Header -->
+  <rect x="30" y="30" width="740" height="80" rx="15" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="75" font-family="Arial" font-size="28" fill="#1F2937" font-weight="bold">Invoice</text>
+  <text x="60" y="100" font-family="Arial" font-size="14" fill="#6B7280">Receipt-style view for the order admin workflow</text>
+  <rect x="680" y="45" width="80" height="50" rx="25" fill="#1F2937"/>
+  <text x="720" y="75" font-family="Arial" font-size="14" fill="#FFFFFF" text-anchor="middle">Back</text>
+  
+  <!-- Invoice Card -->
+  <rect x="30" y="130" width="740" height="440" rx="20" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <!-- Invoice Header -->
+  <text x="60" y="180" font-family="Arial" font-size="14" fill="#6B7280">Invoice ID</text>
+  <text x="60" y="215" font-family="Arial" font-size="32" fill="#1F2937" font-weight="bold">#3</text>
+  <text x="60" y="245" font-family="Arial" font-size="14" fill="#6B7280">Date: 4/17/2026, 10:29:02 AM</text>
+  
+  <text x="400" y="180" font-family="Arial" font-size="14" fill="#6B7280">Invoice To</text>
+  <text x="400" y="215" font-family="Arial" font-size="24" fill="#1F2937" font-weight="bold">Aiko Tanaka</text>
+  <text x="400" y="240" font-family="Arial" font-size="14" fill="#6B7280">aiko@example.com</text>
+  <text x="400" y="260" font-family="Arial" font-size="14" fill="#6B7280">+81 90-1111-1111</text>
+  
+  <!-- Table Header -->
+  <rect x="60" y="300" width="680" height="1" fill="#E5E7EB"/>
+  <text x="60" y="330" font-family="Arial" font-size="12" fill="#6B7280" font-weight="bold">Item Description</text>
+  <text x="320" y="330" font-family="Arial" font-size="12" fill="#6B7280" font-weight="bold">Quantity</text>
+  <text x="450" y="330" font-family="Arial" font-size="12" fill="#6B7280" font-weight="bold">Unit Price</text>
+  <text x="580" y="330" font-family="Arial" font-size="12" fill="#6B7280" font-weight="bold">Discount</text>
+  <text x="680" y="330" font-family="Arial" font-size="12" fill="#6B7280" font-weight="bold">Total</text>
+  <rect x="60" y="345" width="680" height="1" fill="#E5E7EB"/>
+  
+  <!-- Item 1 -->
+  <text x="60" y="375" font-family="Arial" font-size="14" fill="#1F2937">Classic Cheeseburger</text>
+  <text x="330" y="375" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">2</text>
+  <text x="470" y="375" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">17.98</text>
+  <text x="600" y="375" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">0</text>
+  <text x="690" y="375" font-family="Arial" font-size="14" fill="#1F2937" font-weight="bold">35.96</text>
+  
+  <!-- Item 2 -->
+  <rect x="60" y="395" width="680" height="1" fill="#F3F4F6"/>
+  <text x="60" y="425" font-family="Arial" font-size="14" fill="#1F2937">BBQ Bacon Burger</text>
+  <text x="330" y="425" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">1</text>
+  <text x="470" y="425" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">24.52</text>
+  <text x="600" y="425" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="middle">10</text>
+  <text x="690" y="425" font-family="Arial" font-size="14" fill="#1F2937" font-weight="bold">24.52</text>
+  
+  <!-- Summary -->
+  <rect x="60" y="480" width="680" height="1" fill="#E5E7EB"/>
+  <text x="550" y="510" font-family="Arial" font-size="14" fill="#6B7280">Subtotal</text>
+  <text x="690" y="510" font-family="Arial" font-size="14" fill="#1F2937" text-anchor="end">42.50</text>
+  
+  <text x="550" y="535" font-family="Arial" font-size="14" fill="#6B7280">Item Discount</text>
+  <text x="690" y="535" font-family="Arial" font-size="14" fill="#EF4444" text-anchor="end">- 4.50</text>
+  
+  <rect x="550" y="545" width="160" height="1" fill="#E5E7EB"/>
+  
+  <text x="550" y="570" font-family="Arial" font-size="18" fill="#1F2937" font-weight="bold">Total</text>
+  <text x="690" y="570" font-family="Arial" font-size="18" fill="#1F2937" font-weight="bold" text-anchor="end">38.00</text>
+  
+  <text x="400" y="595" font-family="Arial" font-size="12" fill="#6B7280" text-anchor="middle">Invoice Screenshot Placeholder - Replace with actual PNG</text>
+</svg>
